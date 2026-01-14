@@ -16,15 +16,15 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # --- MongoDB Setup (CHANGE YOUR DATABASE NAME HERE)
-MONGO_URL = "mongodb+srv://filesharexbot:uPhC7m78IkR34Wnl@cluster0.pfxnz8t.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
-DB_NAME = "telegram_multibot_manager3"  # Change DB name if you like
+MONGO_URL = "mongodb+srv://nithish7uy:EU4G8ws46ZQr17tF@cluster0.glvel.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+DB_NAME = "telegram_multibot_manager4"  # Change DB name if you like
 mongo_client = AsyncIOMotorClient(MONGO_URL)
 db = mongo_client[DB_NAME]
 
 # --- Constants (replace with your real tokens!)
 TOKEN_FILES = ["token1.txt"]  # Text files not used with MongoDB, but can be left for fallback
 ADMIN_ID = 5706788169
-DASHBOARD_TOKEN = "8171882534:AAEpsRixiurqy7NP_jFVJ5r0IjW9fyRrUnw"
+DASHBOARD_TOKEN = "8572711429:AAEuv6yCuWEdxZU9Bq-Ls1DOrpc4-xSYp0U"
 BATCH_SIZE = 50
 DELAY_BETWEEN_BATCHES = 10
 MAX_RETRIES = 3
@@ -32,7 +32,7 @@ RETRY_DELAY = 2
 BOTS_PER_PAGE = 50
 
 # Mongo-persisted defaults
-MAX_BOTS_LIMIT = 100
+MAX_BOTS_LIMIT = 700
 
 CUSTOM_REPLY_TEXT = """
 🎬 LINKZWALLAH - YOUR ULTIMATE TELEGRAM HUB 🔗
@@ -48,39 +48,39 @@ CUSTOM_REPLY_BUTTONS = InlineKeyboardMarkup(inline_keyboard=[
     # 🎬 MOVIES / VIDEOS
     [InlineKeyboardButton(
         text="🎬 𝗜𝗻𝘀𝘁𝗮 𝗥𝗲𝗲𝗹𝘀 – 𝗩𝗶𝗿𝗮𝗹 𝗩𝗶𝗱𝗲𝗼𝘀",
-        url="https://t.me/+0zfCkImRUnE3OGM8"
+        url="https://t.me/+DytQzAh3iwIzMGJk"
     )],
     [InlineKeyboardButton(
         text="🍿 𝗡𝗲𝘄 𝗟𝗮𝘁𝗲𝘀𝘁 𝗥𝗲𝗹𝗲𝗮𝘀𝗲 𝗠𝗼𝘃𝗶𝗲𝘀",
-        url="https://t.me/+6UpAycQDblo2YWJl"
+        url="https://t.me/+3-YP51kgAJxiNDI1"
     )],
     [InlineKeyboardButton(
         text="🎥 𝗠𝗼𝘃𝗶𝗲 𝗥𝗲𝗾𝘂𝗲𝘀𝘁 𝗚𝗿𝗼𝘂𝗽",
-        url="https://t.me/MOVIE_REQUESTX"
+        url="https://t.me/+Nq17jTwoKgY3MDA0"
     )],
 
     # 🩸 ADULT / 18+
     [InlineKeyboardButton(
         text="🩸 𝗣𝗿𝗲𝗺𝗶𝘂𝗺 𝗟𝗲𝗮𝗸𝘀 & 𝗗𝗲𝘀𝗶 𝗠𝗠𝗦",
-        url="https://t.me/+HGUw39iRJDJjMGFl"
+        url="https://t.me/+Au4zrFadN8QzNjA1"
     )],
     [InlineKeyboardButton(
         text="🍷 𝗗𝗮𝗶𝗹𝘆 𝗙𝗿𝗲𝗲 𝗠𝗠𝗦 𝗩𝗶𝗱𝗲𝗼𝘀",
-        url="https://t.me/+6zSfsoGWf0YyYjQ1"
+        url="https://t.me/+kZI7OM2WTT5iNWQ1"
     )],
     [InlineKeyboardButton(
         text="🕯️ 𝗗𝗮𝗿𝗸 𝗪𝗲𝗯 𝗩𝗶𝗱𝗲𝗼𝘀 (18+)",
-        url="https://t.me/+kcGBwTIHO5UwMTY0"
+        url="https://t.me/+JWi0wY6ncFU1ZDZl"
     )],
     [InlineKeyboardButton(
         text="🍸 𝗔𝗱𝘂𝗹𝘁 𝗡𝗲𝘁𝘄𝗼𝗿𝗸 – 𝗣𝗿𝗶𝘃𝗮𝘁𝗲",
-        url="https://t.me/+3_FkV7kfEVE5ZWFl"
+        url="https://t.me/+kysndj2r-QAxNTQ1"
     )],
 
     # ⚙️ APPS / TOOLS
     [InlineKeyboardButton(
         text="🪙 𝗣𝗿𝗲𝗺𝗶𝘂𝗺 & 𝗠𝗼𝗱 𝗔𝗣𝗞𝘀",
-        url="https://t.me/+ntjpwQC4a7lhNjRl"
+        url="https://t.me/+2rIxvb17Uz40Y2Zl"
     )],
 
     # 🤖 BOTS
